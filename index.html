@@ -76,13 +76,11 @@
 
         header p {
             font-size: 16px;
-            color: #ffffff;
-            opacity: 1;
+            opacity: 0.92;
             max-width: 680px;
         }
 
         .metadata-bar {
-            color: #ffffff;
             display: flex;
             flex-wrap: wrap;
             gap: 20px;
@@ -151,6 +149,10 @@
             .content {
                 padding: 24px 20px 36px;
             }
+            .data-table {
+                display: block;
+                overflow-x: auto;
+            }
         }
 
         nav.table-of-contents li {
@@ -205,6 +207,16 @@
             font-size: 15px;
             margin-bottom: 8px;
             color: var(--text-main);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
 
         .data-table {
@@ -316,20 +328,21 @@
     <header>
         <div class="brand-badge">🦷 Pediatric Dental &amp; Maternal Oral Health</div>
         <h1>Privacy Policy for SmileSprout</h1>
-        <p>Your privacy and the safety of your family's health information are our highest priorities. This policy explains what data SmileSprout collects, how it is used, and how you can delete it.</p>
+        <p>Your privacy and the safety of your family's health information are our highest priorities. This policy explains our data practices, advertising and consent disclosures, and alignment with Google Play Developer Program policies.</p>
         
         <div class="metadata-bar">
             <span><strong>App Name:</strong> SmileSprout</span>
-            <span><strong>Developer:</strong> smilesprout</span>
-            <span><strong>Effective Date:</strong> November 7, 2026</span>
-            <span><strong>Version:</strong> 1.2</span>
+            <span><strong>Package Name:</strong> com.aistudio.oralhygiene.qzwmsf</span>
+            <span><strong>Developer:</strong> Dr. Arnab Santra (smilesprout)</span>
+            <span><strong>Effective Date:</strong> November 26, 2026</span>
+            <span><strong>Version:</strong> 1.1</span>
         </div>
     </header>
 
     <div class="content">
         <div class="summary-card">
             <h3>🛡️ Quick Privacy &amp; Data Safety Summary</h3>
-            <p>SmileSprout is designed for parents and expectant mothers to track family oral hygiene, 2-minute brushing routines, and child teething milestones. <strong>We do not sell user data.</strong> The app currently shows no advertising. Data you choose to sync is sent over encrypted connections and stored with Google Firebase. You can delete your account and your stored records at any time from inside the app, or by email.</p>
+            <p>SmileSprout is designed for parents, expectant mothers, and adult caregivers to track family oral hygiene, 2-minute brushing routines, and child teething milestones. <strong>We do not sell personal or health data.</strong> Health logs are encrypted in transit and at rest, and are never used for ad targeting. Advertising is served via Google AdMob with regional consent controls powered by Google's User Messaging Platform (UMP). Parents retain complete ownership of all records and can delete their account at any time in the app or via our deletion portal.</p>
         </div>
 
         <nav class="table-of-contents">
@@ -338,12 +351,12 @@
                 <li><a href="#overview">1. Overview &amp; Scope</a></li>
                 <li><a href="#data-collected">2. Information We Collect</a></li>
                 <li><a href="#data-use">3. How We Use Information</a></li>
-                <li><a href="#children-families">4. Children's Privacy</a></li>
-                <li><a href="#data-safety-table">5. Data Summary</a></li>
-                <li><a href="#third-party">6. Third-Party Services &amp; SDKs</a></li>
-                <li><a href="#permissions">7. Android Device Permissions</a></li>
-                <li><a href="#retention">8. Data Retention</a></li>
-                <li><a href="#account-deletion">9. Account Deletion</a></li>
+                <li><a href="#advertising-ump">4. Advertising &amp; Consent (AdMob &amp; UMP)</a></li>
+                <li><a href="#children-families">5. Parents, Caregivers &amp; Children's Privacy</a></li>
+                <li><a href="#data-safety-table">6. Google Play Data Safety Matrix</a></li>
+                <li><a href="#third-party">7. Third-Party Services, SDKs &amp; Links</a></li>
+                <li><a href="#permissions">8. Android Device Permissions</a></li>
+                <li><a href="#retention-deletion">9. Data Retention &amp; Account Deletion</a></li>
                 <li><a href="#security">10. Security Measures</a></li>
                 <li><a href="#updates">11. Policy Updates</a></li>
                 <li><a href="#contact">12. Contact Information</a></li>
@@ -353,185 +366,231 @@
         <!-- 1. Overview & Scope -->
         <section id="overview">
             <h2>1. Overview &amp; Scope</h2>
-            <p>This Privacy Policy applies to the <strong>SmileSprout</strong> Android application, developed by <strong>Arnab Santra</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;).</p>
+            <p>This Privacy Policy applies to the <strong>SmileSprout</strong> Android application (Package Name: <code>com.aistudio.oralhygiene.qzwmsf</code>) and its companion web pages hosted at <a href="https://drarnabsantra.github.io" target="_blank" rel="noopener noreferrer">https://drarnabsantra.github.io</a>, developed by <strong>Dr. Arnab Santra</strong> ("we", "us", or "our").</p>
             <p>SmileSprout is a family dental care companion offering:</p>
             <ul>
-                <li><strong>Children Oral Care:</strong> a 2-minute brushing timer with music, child teething timelines, streak badges, and pediatric oral-care guides;</li>
-                <li><strong>Pregnancy Oral Hygiene Care:</strong> trimester-based dental hygiene guidance, symptom and diet logs, and checklists;</li>
-                <li><strong>Routine Reminders:</strong> notifications and alarms for morning and night brushing and dental visits;</li>
-                <li><strong>Education:</strong> general oral health information. It is not a substitute for professional medical or dental advice.</li>
+                <li><strong>Children Oral Care:</strong> Interactive 2-minute brushing timer with rhythm pacing, child teething timelines, streak badges, and pediatric clinical guides;</li>
+                <li><strong>Pregnancy Oral Hygiene Care:</strong> Trimester-specific dental hygiene protocols, gum sensitivity trackers, morning sickness rinse checklists, and prenatal dietary logs;</li>
+                <li><strong>Routine Reminders:</strong> High-priority notifications and exact alarms for morning and nighttime brushing routines and dental clinic visits;</li>
+                <li><strong>Interactive Education &amp; Virtual Clinic Tours:</strong> Multilingual oral health guidance (English, বাংলা, हिंदी), interactive 3D tooth visualizations, and clinic tour videos aligned with ADA, AAPD, and WHO recommendations.</li>
             </ul>
-            <div class="callout-box"><strong>Medical disclaimer:</strong> SmileSprout provides general information only. It does not diagnose, treat or prevent any condition. Always consult a qualified dentist or doctor about your or your child's health.</div>
         </section>
 
         <!-- 2. Information We Collect -->
         <section id="data-collected">
             <h2>2. Information We Collect</h2>
-            <p>SmileSprout collects only what is needed to run its features. You can use many features in local guest mode without creating an account.</p>
-            <h3>A. Information You Provide</h3>
+            <p>We practice data minimization. SmileSprout collects only the information necessary to provide, secure, and sync your family oral health tools:</p>
+
+            <h3>A. Information Provided Directly by the User</h3>
             <ul>
-                <li><strong>Account details:</strong> if you create an account, your email address and either a password (handled by Firebase Authentication; we never see or store it ourselves) or your Google account sign-in details, plus your display name.</li>
-                <li><strong>Parent and child profiles:</strong> your name and your child's name or nickname and age, entered by the parent or guardian.</li>
-                <li><strong>Health and wellness entries:</strong> pregnancy week and due date, self-reported dental symptoms, diet entries, dental visit appointments, oral-health assessments, and brushing session history and streaks.</li>
-                <li><strong>Profile picture (optional):</strong> if you pick a photo from your gallery, only that image is uploaded to Firebase Storage. The app does not otherwise access your photos.</li>
-                <li><strong>Preferences:</strong> language, reminder times, alarm sound, theme and font size.</li>
+                <li><strong>Account Credentials:</strong> When you choose to sync your data across devices, we collect your email address, display name, and profile photo URL (if provided) via Google Sign-In or email/password authentication (Firebase Authentication). You may also use core features locally in guest mode without signing in.</li>
+                <li><strong>Parent &amp; Child Profiles:</strong> Child's first name or nickname, age or birth-month milestones, and optional avatar choices. These are entered strictly by the parent or adult caregiver to tailor brushing guidance and dental eruption timelines.</li>
+                <li><strong>Pregnancy Oral Hygiene &amp; Risk Logs:</strong> Gestational week, self-reported dental symptoms (e.g., gum sensitivity, pregnancy gingivitis notes), caries risk self-assessment entries, and oral hygiene checklist items.</li>
+                <li><strong>Brushing Routine Data:</strong> Timestamps of completed 2-minute morning and evening brushing sessions stored locally (Room database) and synced to Cloud Firestore when signed in.</li>
+                <li><strong>App Preferences:</strong> Selected language (English, বাংলা, हिंदी), reminder schedules, and notification preferences.</li>
             </ul>
-            <h3>B. Collected Automatically</h3>
+
+            <h3>B. Automatically Collected Technical &amp; Advertising Information</h3>
             <ul>
-                <li><strong>Notification token:</strong> a Firebase Cloud Messaging token used to deliver reminders and dental tips to your device.</li>
-                <li><strong>Technical information:</strong> Firebase services may automatically collect limited technical data, such as app installation identifiers and diagnostics, to keep the app working.</li>
+                <li><strong>Push Notification Tokens:</strong> Firebase Cloud Messaging (FCM) installation tokens used strictly to deliver scheduled brushing reminders and oral care alerts.</li>
+                <li><strong>Advertising &amp; Diagnostic Signals (Google AdMob):</strong> When ads are requested, the Google Mobile Ads SDK collects your Android Advertising ID (<code>AD_ID</code>), IP address (used to estimate coarse/approximate location), device attributes, ad interaction events (impressions, clicks, rewarded video completions), and SDK crash/performance diagnostics.</li>
+                <li><strong>On-Device Translation:</strong> Multilingual text translation powered by Google ML Kit runs locally on your Android device without uploading your personal health logs to external translation servers.</li>
             </ul>
-            <h3>C. Stored on Your Device</h3>
-            <p>Your logs and settings are kept in the app's private storage on your phone. If you sync, a copy is also stored in your account in the cloud.</p>
-            <p><strong>Notification history:</strong> the tips and article alerts you receive are saved in the Notification Centre (bell icon) on your device only, together with whether you have read them. They are kept for <strong>7 days</strong> and then deleted automatically. They are not copied to our servers, they are removed when you delete your account, and a new installation of the app starts with an empty Notification Centre.</p>
         </section>
 
         <!-- 3. How We Use Information -->
         <section id="data-use">
             <h2>3. How We Use Information</h2>
+            <p>We process your data strictly for the following purposes:</p>
             <ul>
-                <li><strong>Reminders and tracking:</strong> to schedule brushing alarms, show timers, streaks and history.</li>
-                <li><strong>Cloud sync:</strong> to back up and restore your records across your devices using Google Cloud Firestore. You can sync manually from Profile. If you are signed in and the <strong>Auto sync</strong> switch is on, the app also syncs automatically after you make changes and once a day around midnight (your device's local time). Turn Auto sync off at any time to stop automatic syncing.</li>
-                <li><strong>Notifications:</strong> to send reminders, dental tips and article alerts you have enabled. You can turn dental tips off in the app.</li>
-                <li><strong>Account security:</strong> to sign you in and keep your data private to your account.</li>
+                <li><strong>Habit Tracking &amp; Alarms:</strong> To schedule exact daily brushing reminders and provide countdown timer feedback.</li>
+                <li><strong>Cloud Synchronization &amp; Backup:</strong> To back up and restore your family's brushing milestones and pregnancy checklists across devices via Google Cloud Firestore and Firebase Storage.</li>
+                <li><strong>Educational Personalization:</strong> To display age-appropriate and trimester-appropriate dental education content in your chosen language.</li>
+                <li><strong>Ad Serving &amp; Consent Compliance:</strong> To display banner, native, interstitial, and voluntary rewarded advertisements via Google AdMob while respecting regional consent choices managed by Google UMP.</li>
+                <li><strong>Security &amp; Diagnostics:</strong> To authenticate accounts, enforce access rules, and maintain app stability.</li>
             </ul>
-            <p><strong>Our commitments:</strong></p>
+            <p><strong>Strict Commitments to User Trust:</strong></p>
             <ul>
-                <li>We <strong>do not sell or rent</strong> personal or health information.</li>
-                <li>We <strong>do not use</strong> health logs or child profiles for advertising or profiling.</li>
-                <li>We <strong>do not access</strong> your contacts, microphone, camera or device location. The &quot;Find dentists&quot; button simply opens Google Maps (or your browser) with a search; any location sharing happens inside Google Maps under your own settings.</li>
+                <li>We <strong>do not sell or rent</strong> personal or health information to data brokers.</li>
+                <li>Your child profiles, teething logs, and pregnancy checklists are <strong>never shared</strong> with Google AdMob or used for behavioral ad profiling.</li>
+                <li>We <strong>do not access</strong> device contacts, microphone, precise GPS location, or SMS/call logs.</li>
             </ul>
         </section>
 
-        <!-- 4. Children's Privacy & Families Policy -->
-        <section id="children-families">
-            <h2>4. Children's Privacy</h2>
+        <!-- 4. Advertising & UMP Consent -->
+        <section id="advertising-ump">
+            <h2>4. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
+            <p>To keep SmileSprout's educational resources free for families, the app displays advertisements served by <strong>Google AdMob</strong>:</p>
             <ul>
-                <li><strong>For parents:</strong> SmileSprout is intended for use by parents, expectant mothers and legal guardians. It is not directed at children, and children are not expected to create accounts.</li>
-                <li><strong>Child information:</strong> any child name or age is entered and managed only by the parent or guardian. We do not knowingly collect personal information directly from children.</li>
-                <li><strong>No advertising:</strong> the app currently contains no advertising. If this changes, we will update this policy before ads are shown.</li>
+                <li><strong>Data Used for Ad Delivery &amp; Measurement:</strong> Google AdMob and Google's certified ad technology partners may process your Android Advertising ID (<code>AD_ID</code>), IP address (for approximate location), device model/OS version, ad interaction signals, and diagnostic metrics for ad delivery, frequency capping, aggregated analytics, and invalid-traffic/fraud prevention.</li>
+                <li><strong>GDPR &amp; Regional Consent (Google User Messaging Platform — UMP):</strong> For users in the European Economic Area (EEA), the United Kingdom (UK), and Switzerland, SmileSprout integrates the <strong>Google UMP SDK</strong>. Before loading ads in eligible regions, UMP displays a consent dialog allowing you to choose between personalized ads, non-personalized ads, or managing individual ad-partner preferences in compliance with EU/UK GDPR and the ePrivacy Directive.</li>
+                <li><strong>How to Review, Modify, or Revoke Consent:</strong> Users in EEA/UK/Swiss regions can reopen the UMP consent form at any time via the <strong>Privacy / Ad Consent</strong> option in SmileSprout's Settings screen. All Android users can also reset or delete their Advertising ID at any time under device <strong>Settings &rarr; Privacy &rarr; Ads</strong> (or <strong>Settings &rarr; Google &rarr; Ads</strong>).</li>
             </ul>
             <div class="callout-box">
-                <strong>Parental rights:</strong> Parents and guardians can view, edit or delete any child profile and brushing history in the app at any time, or contact <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a>. If you believe a child has given us personal information, please email us and we will delete it.
+                <strong>Google Partner Disclosures:</strong> Learn how Google processes information from apps that use its advertising services at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a> and review the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
             </div>
         </section>
 
-        <!-- 5. Google Play Data Safety Matrix -->
+        <!-- 5. Children's Privacy -->
+        <section id="children-families">
+            <h2>5. Parents, Caregivers &amp; Children's Privacy</h2>
+            <p>SmileSprout is an educational oral health application intended for <strong>parents, expectant mothers, and adult caregivers (ages 18+)</strong>:</p>
+            <ul>
+                <li><strong>Parent-Controlled Entries:</strong> All child profile details (such as nicknames and tooth eruption dates) are entered and managed solely by the parent or adult caregiver.</li>
+                <li><strong>No Direct Collection from Children:</strong> SmileSprout does not target children under 13 as independent users and does not knowingly collect personal information directly from children under 13 (or the applicable age of digital consent in your jurisdiction).</li>
+            </ul>
+            <div class="callout-box">
+                <strong>Parental &amp; Caregiver Rights:</strong> Parents and caregivers may inspect, update, or permanently delete any child profile or brushing log associated with their account at any time inside the app or by emailing <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a>.
+            </div>
+        </section>
+
+        <!-- 6. Google Play Data Safety Matrix -->
         <section id="data-safety-table">
-            <h2>5. Data Summary</h2>
+            <h2>6. Google Play Data Safety Matrix</h2>
+            <p>The table below summarizes our data collection, sharing, and security practices corresponding to the Google Play Console Data Safety declaration:</p>
+            
             <table class="data-table">
-                <thead><tr><th>Data</th><th>Purpose</th><th>Shared?</th><th>Deletion</th></tr></thead>
+                <thead>
+                    <tr>
+                        <th>Data Category</th>
+                        <th>Specific Data Type</th>
+                        <th>Collected / Shared</th>
+                        <th>Purpose</th>
+                        <th>Security &amp; Deletion</th>
+                    </tr>
+                </thead>
                 <tbody>
-                    <tr><td><strong>Email, display name</strong> (account)</td><td>Sign-in and sync</td><td>Not sold. Processed by Google Firebase</td><td>Deleted with your account</td></tr>
-                    <tr><td><strong>Child name and age, parent name</strong></td><td>Personalised timers and milestones</td><td>Not sold. Stored with Google Firebase if you sync</td><td>Deleted with your account</td></tr>
-                    <tr><td><strong>Health and wellness entries</strong> (pregnancy logs, symptoms, diet, appointments, brushing history)</td><td>App features and sync</td><td>Not sold. Stored with Google Firebase if you sync</td><td>Deleted with your account</td></tr>
-                    <tr><td><strong>Profile photo</strong> (optional)</td><td>Show your avatar</td><td>Stored in Firebase Storage</td><td>Deleted with your account</td></tr>
-                    <tr><td><strong>Notification history</strong> (messages shown in the bell icon)</td><td>Show past tips and alerts</td><td>Stored on your device only, not shared</td><td>Auto-deleted after 7 days; removed on account deletion or uninstall</td></tr>
-                    <tr><td><strong>Notification token and app installation identifiers</strong></td><td>Deliver reminders and tips; keep the app working</td><td>Processed by Google Firebase</td><td>Token removed on logout and account deletion</td></tr>
+                    <tr>
+                        <td><strong>Personal Info</strong></td>
+                        <td>Email address &amp; Name (optional sign-in)</td>
+                        <td>Collected (Never shared)</td>
+                        <td><span class="badge-purpose">Account Management</span> Authentication &amp; cloud sync</td>
+                        <td><span class="badge-safe">Encrypted • User Can Delete</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Personal Info</strong></td>
+                        <td>Child nickname &amp; age milestone</td>
+                        <td>Collected (Never shared)</td>
+                        <td><span class="badge-purpose">App Functionality</span> Eruption timeline &amp; tailored guidance</td>
+                        <td><span class="badge-safe">Encrypted • User Can Delete</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Health &amp; Fitness</strong></td>
+                        <td>Brushing logs, habit streaks, pregnancy &amp; caries notes</td>
+                        <td>Collected (Never shared)</td>
+                        <td><span class="badge-purpose">App Functionality</span> Habit tracking &amp; oral care checklists</td>
+                        <td><span class="badge-safe">Encrypted • User Can Delete</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Location</strong></td>
+                        <td>Approximate location (derived from IP address)</td>
+                        <td>Collected &amp; Shared (Google AdMob)</td>
+                        <td><span class="badge-purpose">Advertising &amp; Analytics</span> Ad delivery, regional consent &amp; fraud prevention</td>
+                        <td><span class="badge-safe">Encrypted in Transit</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>App Activity &amp; Diagnostics</strong></td>
+                        <td>Ad impressions/taps &amp; SDK performance diagnostics</td>
+                        <td>Collected &amp; Shared (Google AdMob)</td>
+                        <td><span class="badge-purpose">Advertising &amp; Analytics</span> Ad measurement, stability &amp; fraud prevention</td>
+                        <td><span class="badge-safe">Encrypted in Transit</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Device &amp; Other IDs</strong></td>
+                        <td>Firebase Cloud Messaging (FCM) Token</td>
+                        <td>Collected (Google Firebase)</td>
+                        <td><span class="badge-purpose">App Functionality</span> Scheduled brushing reminder alerts</td>
+                        <td><span class="badge-safe">Encrypted • Deleted on Logout</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Device &amp; Other IDs</strong></td>
+                        <td>Android Advertising ID (<code>AD_ID</code>)</td>
+                        <td>Collected &amp; Shared (Google AdMob)</td>
+                        <td><span class="badge-purpose">Advertising &amp; Analytics</span> Ad serving, frequency capping &amp; analytics</td>
+                        <td><span class="badge-safe">Encrypted • User Resettable</span></td>
+                    </tr>
                 </tbody>
             </table>
         </section>
 
-        <!-- 6. Third-Party Services & SDKs -->
+        <!-- 7. Third-Party Services, SDKs & Links -->
         <section id="third-party">
-            <h2>6. Third-Party Services</h2>
-            <p>SmileSprout uses these Google services to operate. Each processes data under its own privacy terms:</p>
+            <h2>7. Third-Party Services, SDKs &amp; External Links</h2>
+            <p>SmileSprout integrates trusted third-party SDKs and external content hosts:</p>
             <ul>
-                <li><strong>Firebase Authentication</strong> for sign-in (email and password, or Google). (<a href="https://firebase.google.com/support/privacy">Firebase Privacy</a>)</li>
-                <li><strong>Cloud Firestore</strong> to store synced records. (<a href="https://cloud.google.com/security/privacy">Google Cloud Privacy</a>)</li>
-                <li><strong>Firebase Storage</strong> to store your optional profile photo.</li>
-                <li><strong>Firebase Cloud Messaging</strong> to deliver notifications.</li>
-                <li><strong>Google Play services</strong> for sign-in and system functions.</li>
-                <li><strong>Google ML Kit Translation</strong> to translate dental tips on your device. It may download language files; your text is not sent to us.</li>
-                <li><strong>Google Maps</strong> is opened only when you tap the dentist search button and is governed by Google's own policy.</li>
+                <li><strong>Google Firebase (Authentication, Cloud Firestore, Storage, Cloud Messaging):</strong> Provides secure user sign-in, encrypted database/media sync, and reminder notifications. (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy Policy</a>)</li>
+                <li><strong>Google Mobile Ads (AdMob) &amp; User Messaging Platform (UMP):</strong> Serves advertisements and manages regional user privacy consent. (<a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Ads Privacy Policy</a>)</li>
+                <li><strong>Google ML Kit (On-Device Translation):</strong> Translates educational guidance locally on your device without sending personal health logs to cloud servers.</li>
+                <li><strong>Interactive 3D Tooth Models &amp; Video Tours:</strong> Viewing embedded 3D dental models (Sketchfab) or streaming virtual clinic tour videos transmits standard network metadata (IP address and user-agent) to the media host to deliver the stream.</li>
+                <li><strong>Third-Party Oral Care Product Links (Affiliate Disclosure):</strong> SmileSprout features curated oral care product recommendations linking to external retailers (such as Amazon India). Some links may be affiliate links through which we earn a small commission at no extra cost to you. Purchases and browsing on external retailer sites are governed by those retailers' privacy policies.</li>
             </ul>
         </section>
 
-        <!-- 7. Android Device Permissions -->
+        <!-- 8. Android Device Permissions -->
         <section id="permissions">
-            <h2>7. Android Permissions</h2>
+            <h2>8. Android Device Permissions</h2>
+            <p>In accordance with Google Play's Least Privilege guidelines, SmileSprout requests only permissions strictly required for user-facing features:</p>
             <ul>
-                <li><strong>POST_NOTIFICATIONS:</strong> show reminders and alerts.</li>
-                <li><strong>SCHEDULE_EXACT_ALARM:</strong> ring brushing alarms at the exact time you set.</li>
-                <li><strong>USE_FULL_SCREEN_INTENT:</strong> show the brushing alarm on screen when your phone is locked.</li>
-                <li><strong>FOREGROUND_SERVICE and FOREGROUND_SERVICE_MEDIA_PLAYBACK:</strong> play the alarm sound and brushing music while the timer runs.</li>
-                <li><strong>RECEIVE_BOOT_COMPLETED:</strong> restore your alarms after the phone restarts.</li>
-                <li><strong>VIBRATE:</strong> vibration during alarms and brushing.</li>
-                <li><strong>INTERNET and ACCESS_NETWORK_STATE:</strong> sync, notifications and loading content.</li>
-            </ul>
-            <p>The app does not request location, contacts, camera or microphone permissions. Choosing a profile photo uses Android's photo picker, which shares only the image you select.</p>
-        </section>
-
-        <!-- 8. Data Retention & Account Deletion -->
-        <section id="retention">
-            <h2>8. Data Retention</h2>
-            <ul>
-                <li><strong>Account and synced data:</strong> kept in the cloud only while your account exists, and removed when you delete your account (see Section 9).</li>
-                <li><strong>Data on your device:</strong> kept until you delete your account, uninstall the app or clear its storage. Automatic phone backups of the app's data are turned off.</li>
-                <li><strong>Notification history:</strong> kept on your device for 7 days, then deleted automatically.</li>
-                <li><strong>Tip delivery log:</strong> we keep a general log of which tips were sent, so we do not repeat them. It is not linked to any user.</li>
-                <li><strong>Backups:</strong> Google may keep residual backup copies of deleted cloud data for a limited period under its own policies.</li>
+                <li><strong><code>SCHEDULE_EXACT_ALARM</code>:</strong> Ensures morning and nighttime 2-minute brushing alarms ring reliably at your scheduled time, even when the device is in battery-saving Doze mode.</li>
+                <li><strong><code>POST_NOTIFICATIONS</code> (Android 13+):</strong> Displays routine brushing reminders, timer alerts, and oral care notifications in your notification tray.</li>
+                <li><strong><code>FOREGROUND_SERVICE</code> (<code>shortService</code>) &amp; <code>WAKE_LOCK</code>:</strong> Keeps the active 2-minute brushing alarm alert reliable while ringing without running persistent background services.</li>
+                <li><strong><code>USE_FULL_SCREEN_INTENT</code>:</strong> Displays the full-screen brushing alarm interface when a scheduled brushing alarm triggers on a locked screen.</li>
+                <li><strong><code>RECEIVE_BOOT_COMPLETED</code>:</strong> Automatically restores your scheduled morning and nighttime brushing alarms after your device restarts.</li>
+                <li><strong><code>VIBRATE</code>:</strong> Provides tactile haptic feedback during brushing alarms and 30-second quadrant transitions.</li>
+                <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Enables encrypted cloud sync with Firebase, ad delivery via AdMob, and loading educational media.</li>
             </ul>
         </section>
 
-        <section id="account-deletion">
-            <h2>9. Account Deletion</h2>
-            <p>You can delete your account and your data at any time, in any of three ways. A public page with the same instructions is available here:
-            <a href="https://drarnabsantra.github.io/smilesproutapp_privacy_policy/account-deletion.html">https://drarnabsantra.github.io/smilesproutapp_privacy_policy/account-deletion.html</a></p>
-            <h3>Option A: In the App</h3>
+        <!-- 9. Data Retention & Account Deletion -->
+        <section id="retention-deletion">
+            <h2>9. Data Retention &amp; Account Deletion</h2>
+            <p>Local app data remains on your device until you clear app storage or uninstall SmileSprout. Cloud account records are retained only while your account remains active. In compliance with Google Play's <strong>User Data and Account Deletion Policy</strong> and India's <strong>Digital Personal Data Protection Act (DPDPA), 2023</strong>, you can permanently delete your account and cloud data via either pathway below:</p>
+            
+            <h3>Pathway A: In-App Account &amp; Data Deletion</h3>
             <ol>
-                <li>Open SmileSprout and go to the <strong>Profile</strong> tab.</li>
-                <li>Scroll to the bottom and tap the red <strong>Delete</strong> account button.</li>
-                <li>Confirm. If you signed in a while ago, the app may ask you to sign in again first; do that and repeat the steps.</li>
+                <li>Open <strong>SmileSprout</strong> and navigate to <strong>Settings &rarr; Account Settings</strong>;</li>
+                <li>Select <strong>Delete Account</strong> and confirm your request.</li>
             </ol>
-            <h3>Option B: Online Request Page</h3>
-            <p>If you no longer have the app, open the <a href="https://drarnabsantra.github.io/smilesproutapp_privacy_policy/account-deletion.html">account deletion page</a> and follow the steps to send your request.</p>
-            <h3>Option C: By Email</h3>
-            <p>Email <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a> from your registered address with the subject <strong>Data Deletion Request - SmileSprout</strong>. We will verify the request and delete your data within 7 business days, then confirm by email.</p>
-            <h3>What is deleted</h3>
-            <ul>
-                <li>Your sign-in account and profile (name, email).</li>
-                <li>Child profiles, brushing history and streaks, pregnancy logs, symptoms, diet entries, appointments and risk assessments stored in the cloud.</li>
-                <li>Your optional profile photo and your notification token.</li>
-                <li>Data stored in the app on that device, including your Notification Centre history.</li>
-            </ul>
-            <p><strong>What may remain:</strong> residual backup copies held by Google for a limited period (see Section 8). Data kept only on a phone in guest mode is removed when you uninstall the app or clear its storage.</p>
+            <p>Upon confirmation, your Firebase Authentication record and all associated Cloud Firestore documents (child profiles, brushing records, pregnancy checklists, and streaks) are permanently deleted.</p>
+
+            <h3>Pathway B: Web &amp; Email Data Deletion Request</h3>
+            <p>If you have uninstalled the app or prefer to submit a deletion request remotely, visit our <a href="account-deletion.html" style="font-weight: 700; text-decoration: underline;">Account &amp; Data Deletion Request Portal</a> or email <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a> from your registered email address with the subject line <code>Data Deletion Request - SmileSprout</code>. Verified deletion requests are completed within 7 business days.</p>
         </section>
 
-        <!-- 9. Security Measures -->
+        <!-- 10. Security Measures -->
         <section id="security">
-            <h2>10. Security</h2>
+            <h2>10. Security Measures</h2>
             <ul>
-                <li><strong>Encryption in transit:</strong> data sent between the app and Google servers uses TLS.</li>
-                <li><strong>Access rules:</strong> Firestore and Storage security rules limit each account's data to its own signed-in user.</li>
-                <li><strong>Passwords:</strong> passwords are handled by Firebase Authentication and are not stored by us.</li>
-                <li>No system is perfectly secure, and we cannot guarantee absolute security.</li>
+                <li><strong>Transport Layer Security (TLS/HTTPS):</strong> All network communication between SmileSprout, Google Firebase, and Google AdMob is encrypted in transit using HTTPS/TLS.</li>
+                <li><strong>User-Scoped Firestore Rules:</strong> Cloud Firestore security rules enforce strict user-ID isolation so only your authenticated account can read or modify your family records.</li>
+                <li><strong>No Plaintext Passwords:</strong> Authentication is handled exclusively by Google Identity Services and Firebase Authentication.</li>
             </ul>
         </section>
 
-        <!-- 10. Policy Updates -->
+        <!-- 11. Policy Updates -->
         <section id="updates">
             <h2>11. Changes to This Privacy Policy</h2>
-            <p>We may periodically update this Privacy Policy to reflect app enhancements or changes in legal regulations. When changes are made, the revised policy will be posted on this webpage with an updated "Effective Date". We encourage you to review this page periodically.</p>
+            <p>We may periodically update this Privacy Policy to reflect app updates, SDK changes, or regulatory requirements. Revised versions will be posted on this page with an updated Effective Date.</p>
         </section>
 
-        <!-- 11. Contact Information -->
+        <!-- 12. Contact Information -->
         <section id="contact">
-            <h2>12. Contact Us &amp; Developer Information</h2>
-            <p>If you have questions, concerns, or requests regarding this Privacy Policy or your family's data privacy, please contact the lead developer:</p>
+            <h2>12. Contact Us &amp; Data Safety Officer</h2>
+            <p>If you have questions, consent inquiries, or data deletion requests regarding this Privacy Policy, please contact:</p>
             <div class="contact-card">
-                <p><strong>App:</strong> SmileSprout (Family Pediatric &amp; Maternal Dental Companion)</p>
-                <p><strong>Lead Developer:</strong> smilesprout</p>
-                <p><strong>Developer Email:</strong> <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a></p>
-                <p><strong>Data Safety Officer / Support:</strong> Arnab Santra (<a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a>)</p>
+                <p><strong>App:</strong> SmileSprout (Pediatric Dental &amp; Maternal Oral Care Companion)</p>
+                <p><strong>Application Package:</strong> <code>com.aistudio.oralhygiene.qzwmsf</code></p>
+                <p><strong>Developer &amp; Data Safety Officer:</strong> Dr. Arnab Santra</p>
+                <p><strong>Support &amp; Privacy Email:</strong> <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a></p>
+                <p><strong>Website:</strong> <a href="https://drarnabsantra.github.io" target="_blank" rel="noopener noreferrer">https://drarnabsantra.github.io</a></p>
                 <p><strong>Country of Origin:</strong> India</p>
             </div>
         </section>
     </div>
 
     <footer>
-        <p>&copy; 2026 SmileSprout. All rights reserved. Developed by smilesprout.</p>
-        <p style="margin-top: 8px; font-size: 13px;"></p>
+        <p>&copy; 2026 SmileSprout &bull; Developed by Dr. Arnab Santra. All rights reserved.</p>
+        <p style="margin-top: 8px; font-size: 13px;">In compliance with Google Play Developer Program Policies, EU/UK GDPR, and India DPDPA 2023.</p>
     </footer>
 </div>
 
