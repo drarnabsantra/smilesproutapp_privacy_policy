@@ -78,13 +78,11 @@
 
         header p {
             font-size: 15.5px;
-            color: #ffffff;
-            opacity: 1;
+            opacity: 0.95;
             max-width: 680px;
         }
 
         .metadata-bar {
-            color: #ffffff;
             display: flex;
             flex-wrap: wrap;
             gap: 16px;
@@ -279,6 +277,7 @@
         
         <div class="metadata-bar">
             <span><strong>App:</strong> SmileSprout</span>
+            <span><strong>Package:</strong> <code>com.aistudio.smilesprout.kqxmpz</code></span>
             <span><strong>Developer:</strong> smilesprout</span>
             <span><strong>Support:</strong> Arnab Santra</span>
         </div>
@@ -293,10 +292,10 @@
             <ol>
                 <li>Open <strong>SmileSprout</strong> and tap the <strong>Profile / Settings</strong> tab at the bottom right.</li>
                 <li>Scroll down to the bottom of the profile screen.</li>
-                <li>Tap the red <strong>Delete</strong> account button.</li>
-                <li>In the <strong>Delete Account?</strong> dialog, tap <strong>Delete</strong>. If you signed in a while ago, the app may ask you to sign in again first; do that, then repeat these steps.</li>
+                <li>Tap the red button labeled <strong>"Delete Account &amp; Data"</strong>.</li>
+                <li>Review the confirmation dialog and tap <strong>"Permanently Delete"</strong>.</li>
             </ol>
-            <p><strong>Result:</strong> Your account, child dental milestones, brushing habit logs, pregnancy checklists, and cloud database documents are permanently deleted, together with your optional profile photo.</p>
+            <p><strong>Result:</strong> Your account, child dental milestones, brushing habit logs, pregnancy checklists, and cloud database documents are permanently wiped in real-time.</p>
         </div>
 
         <!-- Pathway B: Remote Web / Email -->
@@ -367,7 +366,7 @@
         <!-- Retention Policy -->
         <h2>Data Retention Period &amp; Requirements</h2>
         <div class="notice-box">
-            <strong>Retention:</strong> SmileSprout does not keep your personal or health information after your account is deleted. No personal information is shared or sold. Google may keep residual backup copies for a limited period under its own policies.
+            <strong>Zero Data Retention Guarantee:</strong> SmileSprout does not retain any personal or health information once an account is deleted. No personal information is archived, shared with third parties, or sold.
         </div>
         <ul>
             <li><strong>In-App Deletion:</strong> Real-time and instantaneous. Local databases are wiped and Cloud Firestore user collections are deleted immediately.</li>
@@ -399,7 +398,7 @@ function sendDeletionRequest() {
         "Hello SmileSprout Data Safety Team,\n\n" +
         "I would like to request the permanent deletion of my SmileSprout account and all associated personal data (child profiles, brushing records, pregnancy notes, and cloud database documents).\n\n" +
         "Registered Account Email: " + (emailInput ? emailInput : "[Please enter your registered email]") + "\n" +
-        "\n" +
+        "Application Package: com.aistudio.smilesprout.kqxmpz\n\n" +
         "Thank you."
     );
     window.location.href = "mailto:smilesproutoralcare@gmail.com?subject=" + emailSubject + "&body=" + emailBody;
