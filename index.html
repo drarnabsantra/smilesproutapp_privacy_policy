@@ -333,9 +333,9 @@
         <div class="metadata-bar">
             <span><strong>App Name:</strong> SmileSprout</span>
             <span><strong>Package Name:</strong> com.aistudio.oralhygiene.qzwmsf</span>
-            <span><strong>Developer:</strong> Dr. Arnab Santra (smilesprout)</span>
-            <span><strong>Effective Date:</strong> November 26, 2026</span>
-            <span><strong>Version:</strong> 1.1</span>
+            <span><strong>Developer:</strong> Arnab Santra (smilesprout)</span>
+            <span><strong>Effective Date:</strong> December 11, 2026</span>
+            <span><strong>Version:</strong> 1.2</span>
         </div>
     </header>
 
@@ -366,7 +366,7 @@
         <!-- 1. Overview & Scope -->
         <section id="overview">
             <h2>1. Overview &amp; Scope</h2>
-            <p>This Privacy Policy applies to the <strong>SmileSprout</strong> Android application (Package Name: <code>com.aistudio.oralhygiene.qzwmsf</code>) and its companion web pages hosted at <a href="https://drarnabsantra.github.io" target="_blank" rel="noopener noreferrer">https://drarnabsantra.github.io</a>, developed by <strong>Dr. Arnab Santra</strong> ("we", "us", or "our").</p>
+            <p>This Privacy Policy applies to the <strong>SmileSprout</strong> Android application (Package Name: <code>com.aistudio.oralhygiene.qzwmsf</code>) and its companion web pages hosted at <a href="https://drarnabsantra.github.io" target="_blank" rel="noopener noreferrer">https://drarnabsantra.github.io</a>, developed by <strong>Arnab Santra</strong> ("we", "us", or "our").</p>
             <p>SmileSprout is a family dental care companion offering:</p>
             <ul>
                 <li><strong>Children Oral Care:</strong> Interactive 2-minute brushing timer with rhythm pacing, child teething timelines, streak badges, and pediatric clinical guides;</li>
@@ -383,7 +383,7 @@
 
             <h3>A. Information Provided Directly by the User</h3>
             <ul>
-                <li><strong>Account Credentials:</strong> When you choose to sync your data across devices, we collect your email address, display name, and profile photo URL (if provided) via Google Sign-In or email/password authentication (Firebase Authentication). You may also use core features locally in guest mode without signing in.</li>
+                <li><strong>Account Credentials:</strong> When you choose to sync your data across devices, we collect your email address, display name, and profile photo (if you choose to upload one, stored in Firebase Storage) via Google Sign-In or email/password authentication (Firebase Authentication). You may also use core features locally in guest mode without signing in.</li>
                 <li><strong>Parent &amp; Child Profiles:</strong> Child's first name or nickname, age or birth-month milestones, and optional avatar choices. These are entered strictly by the parent or adult caregiver to tailor brushing guidance and dental eruption timelines.</li>
                 <li><strong>Pregnancy Oral Hygiene &amp; Risk Logs:</strong> Gestational week, self-reported dental symptoms (e.g., gum sensitivity, pregnancy gingivitis notes), caries risk self-assessment entries, and oral hygiene checklist items.</li>
                 <li><strong>Brushing Routine Data:</strong> Timestamps of completed 2-minute morning and evening brushing sessions stored locally (Room database) and synced to Cloud Firestore when signed in.</li>
@@ -500,7 +500,7 @@
                         <td>Firebase Cloud Messaging (FCM) Token</td>
                         <td>Collected (Google Firebase)</td>
                         <td><span class="badge-purpose">App Functionality</span> Scheduled brushing reminder alerts</td>
-                        <td><span class="badge-safe">Encrypted • Deleted on Logout</span></td>
+                        <td><span class="badge-safe">Encrypted • Deleted on Account Deletion</span></td>
                     </tr>
                     <tr>
                         <td><strong>Device &amp; Other IDs</strong></td>
@@ -551,7 +551,7 @@
                 <li>Open <strong>SmileSprout</strong> and navigate to <strong>Settings &rarr; Account Settings</strong>;</li>
                 <li>Select <strong>Delete Account</strong> and confirm your request.</li>
             </ol>
-            <p>Upon confirmation, your Firebase Authentication record and all associated Cloud Firestore documents (child profiles, brushing records, pregnancy checklists, and streaks) are permanently deleted.</p>
+            <p>Upon confirmation, your Firebase Authentication record, your Cloud Firestore documents (child profiles, brushing records, pregnancy checklists, streaks, settings, and notification token) and your uploaded profile photo are permanently deleted. For security, you may be asked to sign out and sign in again before deletion if your last sign-in was more than a few minutes ago.</p>
 
             <h3>Pathway B: Web &amp; Email Data Deletion Request</h3>
             <p>If you have uninstalled the app or prefer to submit a deletion request remotely, visit our <a href="account-deletion.html" style="font-weight: 700; text-decoration: underline;">Account &amp; Data Deletion Request Portal</a> or email <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a> from your registered email address with the subject line <code>Data Deletion Request - SmileSprout</code>. Verified deletion requests are completed within 7 business days.</p>
@@ -563,7 +563,7 @@
             <ul>
                 <li><strong>Transport Layer Security (TLS/HTTPS):</strong> All network communication between SmileSprout, Google Firebase, and Google AdMob is encrypted in transit using HTTPS/TLS.</li>
                 <li><strong>User-Scoped Firestore Rules:</strong> Cloud Firestore security rules enforce strict user-ID isolation so only your authenticated account can read or modify your family records.</li>
-                <li><strong>No Plaintext Passwords:</strong> Authentication is handled exclusively by Google Identity Services and Firebase Authentication.</li>
+                <li><strong>No Plaintext Passwords:</strong> Passwords are never stored in plain text. Cloud sign-in is handled by Google Identity Services and Firebase Authentication, and any credentials kept on your device are encrypted using the Android Keystore.</li>
             </ul>
         </section>
 
@@ -580,7 +580,7 @@
             <div class="contact-card">
                 <p><strong>App:</strong> SmileSprout (Pediatric Dental &amp; Maternal Oral Care Companion)</p>
                 <p><strong>Application Package:</strong> <code>com.aistudio.oralhygiene.qzwmsf</code></p>
-                <p><strong>Developer &amp; Data Safety Officer:</strong> Dr. Arnab Santra</p>
+                <p><strong>Developer &amp; Data Safety Officer:</strong> Arnab Santra</p>
                 <p><strong>Support &amp; Privacy Email:</strong> <a href="mailto:smilesproutoralcare@gmail.com">smilesproutoralcare@gmail.com</a></p>
                 <p><strong>Website:</strong> <a href="https://drarnabsantra.github.io" target="_blank" rel="noopener noreferrer">https://drarnabsantra.github.io</a></p>
                 <p><strong>Country of Origin:</strong> India</p>
@@ -589,7 +589,7 @@
     </div>
 
     <footer>
-        <p>&copy; 2026 SmileSprout &bull; Developed by Dr. Arnab Santra. All rights reserved.</p>
+        <p>&copy; 2026 SmileSprout &bull; Developed by Arnab Santra. All rights reserved.</p>
         <p style="margin-top: 8px; font-size: 13px;">In compliance with Google Play Developer Program Policies, EU/UK GDPR, and India DPDPA 2023.</p>
     </footer>
 </div>
